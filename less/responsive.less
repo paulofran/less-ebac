@@ -1,0 +1,26 @@
+// ===============================
+// ESTILOS RESPONSIVOS
+// ===============================
+
+// Tablet (até 1023px)
+@media screen and (max-width: 1023px) {
+    .container {
+        max-width: @max-width-mobile;
+    }
+
+    .products {
+        grid-template-columns: repeat(@grid-columns-tablet, @grid-item-width-tablet);
+        column-gap: @grid-gap-tablet;
+    }
+}
+
+// Mobile (até 767px)  
+@media screen and (max-width: 767px) {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: @spacing-lg;
+    }
+}

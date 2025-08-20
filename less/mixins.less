@@ -1,0 +1,56 @@
+// ===============================
+// MIXINS E FUNÇÕES
+// ===============================
+
+// Mixin para reset básico
+.reset() {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: @font-family;
+}
+
+// Mixin para container responsivo
+.container() {
+    max-width: @max-width-desktop;
+    width: 100%;
+    margin: 0 auto;
+}
+
+// Mixin para flexbox center
+.flex-center() {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+// Mixin para botão
+.button(@bg-color, @hover-color, @text-color: #fff) {
+    display: block;
+    background-color: @bg-color;
+    color: @text-color;
+    text-align: center;
+    padding: @spacing-xs 0;
+    border-radius: @border-radius-sm;
+    margin-top: @spacing-xs;
+    text-decoration: none;
+    
+    &:hover {
+        background-color: @hover-color;
+    }
+}
+
+// Mixin para grid responsivo
+.grid(@columns, @gap) {
+    display: grid;
+    grid-template-columns: repeat(@columns, @gap);
+    column-gap: @grid-gap-desktop;
+    row-gap: @grid-row-gap;
+    width: 100%;
+}
+
+// Mixin para imagem responsiva
+.responsive-image() {
+    width: 100%;
+    border-radius: @border-radius-md;
+}

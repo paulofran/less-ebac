@@ -1,0 +1,30 @@
+// ===============================
+// ESTILOS DOS PRODUTOS
+// ===============================
+
+section {
+    padding: @spacing-xxl 0;
+}
+
+.products {
+    margin-top: @spacing-xl;
+    .grid(@grid-columns-desktop, @grid-item-width-desktop);
+}
+
+.product-item {
+    img {
+        .responsive-image();
+    }
+    
+    h4 {
+        margin-top: @spacing-xs;
+    }
+    
+    p {
+        margin-top: @spacing-xs;
+    }
+}
+
+.product-button {
+    .button(@secondary-color, @secondary-hover);
+}
